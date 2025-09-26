@@ -1,0 +1,5 @@
+Python is fun and powerful.
+File handling lets you read and write data.
+Exceptions help catch and handle errors gracefully.
+Always close files or use 'with' to manage them safely.
+Practice makes perfect when learning Python.
